@@ -54,23 +54,14 @@ END
 
 #### Output Table
 
-| MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
-| ----------------------- | ------------------------ |
-|       1200🔢       01         12
-
-|         1200                    |
-
+<img width="808" height="1521" alt="1d30dae0-edcf-453a-be03-dc6071c768fa" src="https://github.com/user-attachments/assets/57a02734-849d-4c15-a120-81ac4e7d8a88" />
 #### Manual Calculations
-
-(Add your calculation here)
-
----
-
+<img width="853" height="1459" alt="effbea6e-fae3-407f-962b-ec6d07357883" src="https://github.com/user-attachments/assets/0ac251d4-30a1-45fa-aa51-32a566aabe63" />
 ## OUTPUT IMAGE FROM MASM SOFTWARE
+<img width="852" height="530" alt="eb950c60-76fe-48a4-ba01-5d4fdddfe9f4" src="https://github.com/user-attachments/assets/73f90484-b14c-4019-9786-6d3556f677da" />
 
 ## 2. SUBTRACTION
-
-#### Algorithm
+<img width="837" height="1494" alt="9cbc97ad-a788-420e-b0c3-6620b2d98069" src="https://github.com/user-attachments/assets/407aebf5-37ad-41b5-9b20-d61ceef02b89" />
 
 1. Initialize memory and store 1st data.
 2. Increment to get 2nd data.
@@ -107,18 +98,16 @@ END
 
 #### Output Table
 
-| MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
-| ----------------------- | ------------------------ |
-|                         |                          |
+<img width="837" height="1494" alt="image" src="https://github.com/user-attachments/assets/04a5d6da-0ffc-4221-885f-b90324080514" />
 
 #### Manual Calculations
 
-(Add your calculation here)
+<img width="832" height="1492" alt="image" src="https://github.com/user-attachments/assets/83870042-99eb-4808-9c96-66fed1a2bcd0" />
 
----
 
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
+<img width="877" height="417" alt="image" src="https://github.com/user-attachments/assets/545814f0-911a-4221-b2c6-a2f91bea460a" />
 
 ## 3. MULTIPLICATION
 
@@ -156,17 +145,14 @@ END
 
 #### Output Table
 
-| MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
-| ----------------------- | ------------------------ |
-|                         |                          |
+<img width="853" height="1500" alt="image" src="https://github.com/user-attachments/assets/4acabba2-784c-4cac-83cc-4dd715ec5b4b" />
+
 
 #### Manual Calculations
-
-(Add your calculation here)
-
----
+<img width="832" height="1492" alt="image" src="https://github.com/user-attachments/assets/a0ea980e-7825-4bd1-9682-0adf8335d936" />
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
+<img width="871" height="536" alt="image" src="https://github.com/user-attachments/assets/f7f6c77c-205d-4c3d-bcb5-933c9109e097" />
 
 ## 4. DIVISION
 
@@ -201,17 +187,16 @@ END
 
 #### Output Table
 
-| MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
-| ----------------------- | ------------------------ |
-|                         |                          |
+<img width="858" height="1496" alt="image" src="https://github.com/user-attachments/assets/5c4370d1-308d-4d69-b620-0a7d5f88b723" />
+
 
 #### Manual Calculations
 
-(Add your calculation here)
+<img width="832" height="1492" alt="image" src="https://github.com/user-attachments/assets/a0ea980e-7825-4bd1-9682-0adf8335d936" />
 
----
 ## OUTPUT FROM MASM SOFTWARE
 
+<img width="867" height="521" alt="image" src="https://github.com/user-attachments/assets/1987d80a-c494-4874-9235-2bab0a97e679" />
 
 
 ## RESULT
