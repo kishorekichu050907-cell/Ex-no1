@@ -61,7 +61,7 @@ END
 <img width="852" height="530" alt="eb950c60-76fe-48a4-ba01-5d4fdddfe9f4" src="https://github.com/user-attachments/assets/73f90484-b14c-4019-9786-6d3556f677da" />
 
 ## 2. SUBTRACTION
-<img width="837" height="1494" alt="9cbc97ad-a788-420e-b0c3-6620b2d98069" src="https://github.com/user-attachments/assets/407aebf5-37ad-41b5-9b20-d61ceef02b89" />
+
 
 1. Initialize memory and store 1st data.
 2. Increment to get 2nd data.
